@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-21T01:13:48.282Z",
+  "updatedAt": "2026-11-28T17:48:36.102Z",
   "problems": [
     {
       "frontendId": "1",
@@ -404,6 +404,26 @@
           "path": "LeetCode-Solutions/Easy/0575-distribute-candies/Python/0575-distribute-candies.py",
           "sha": "38a596cce5afdcadcb9c0533cee9212238de503e",
           "lastSyncedAt": "2026-11-15T03:56:09.653Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "LeetCode-Solutions/Easy/3483-unique-3-digit-even-numbers/",
+      "readmePath": "LeetCode-Solutions/Easy/3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "3483-unique-3-digit-even-numbers.py",
+          "path": "LeetCode-Solutions/Easy/3483-unique-3-digit-even-numbers/Python/3483-unique-3-digit-even-numbers.py",
+          "sha": "52bb28e617099f45ca0e8fec830a4180a61ee04f",
+          "lastSyncedAt": "2026-11-28T17:48:36.102Z"
         }
       ]
     },
