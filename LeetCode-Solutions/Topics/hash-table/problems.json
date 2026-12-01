@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T08:46:15.591Z",
+  "updatedAt": "2026-12-01T09:05:26.514Z",
   "problems": [
     {
       "frontendId": "1",
@@ -404,6 +404,26 @@
           "path": "LeetCode-Solutions/Easy/0575-distribute-candies/Python/0575-distribute-candies.py",
           "sha": "38a596cce5afdcadcb9c0533cee9212238de503e",
           "lastSyncedAt": "2026-11-15T03:56:09.653Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "LeetCode-Solutions/Easy/1748-sum-of-unique-elements/",
+      "readmePath": "LeetCode-Solutions/Easy/1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1748-sum-of-unique-elements.py",
+          "path": "LeetCode-Solutions/Easy/1748-sum-of-unique-elements/Python/1748-sum-of-unique-elements.py",
+          "sha": "3f470fc935708627d7ea40ea746b1e5021ebf0c5",
+          "lastSyncedAt": "2026-12-01T09:05:26.514Z"
         }
       ]
     },
