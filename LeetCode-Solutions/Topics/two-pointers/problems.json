@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-15T03:56:09.653Z",
+  "updatedAt": "2026-12-06T14:31:48.647Z",
   "problems": [
     {
       "frontendId": "26",
@@ -264,6 +264,26 @@
           "path": "LeetCode-Solutions/Easy/1385-find-the-distance-value-between-two-arrays/Python/1385-find-the-distance-value-between-two-arrays.py",
           "sha": "6c5d4a03e0ec2d482bb62a7fc55c26ba6d8aa591",
           "lastSyncedAt": "2026-11-15T03:56:09.653Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "LeetCode-Solutions/Easy/3884-first-matching-character-from-both-ends/",
+      "readmePath": "LeetCode-Solutions/Easy/3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "3884-first-matching-character-from-both-ends.py",
+          "path": "LeetCode-Solutions/Easy/3884-first-matching-character-from-both-ends/Python/3884-first-matching-character-from-both-ends.py",
+          "sha": "8dbcdaae9cb2cfd944bb5a1f995f5036e826808f",
+          "lastSyncedAt": "2026-12-06T14:31:48.647Z"
         }
       ]
     },
