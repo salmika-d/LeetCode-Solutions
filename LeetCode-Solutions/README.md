@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 91 | 85 | 6 | 0 |
+| 93 | 87 | 6 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 78 |
+| 1 days | 10 days | 80 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-29 | 1 |
-| 2026-09-30 | 1 |
 | 2026-10-04 | 1 |
 | 2026-10-19 | 2 |
 | 2026-10-20 | 1 |
@@ -29,16 +27,18 @@ Contains topicwise list of solved problems.
 | 2026-11-22 | 1 |
 | 2026-11-28 | 1 |
 | 2026-12-01 | 1 |
+| 2026-12-06 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 42% |
-| String | 32 | 35% |
+| Array | 39 | 42% |
+| String | 34 | 37% |
 | Hash Table | 24 | 26% |
 | Math | 22 | 24% |
-| Two Pointers | 15 | 16% |
+| Two Pointers | 17 | 18% |
 | Bit Manipulation | 13 | 14% |
 | Sorting | 13 | 14% |
 | Counting | 7 | 8% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 38 |
+| [Array](Topics/array/) | 39 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 13 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -88,11 +88,11 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 7 |
 | [Sorting](Topics/sorting/) | 13 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 32 |
+| [String](Topics/string/) | 34 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 17 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
